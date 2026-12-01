@@ -7,6 +7,8 @@ Your order **{{ $order->order_number }}** has been confirmed with **Pay on Deliv
 
 @include('emails.partials.order-summary', ['order' => $order])
 
+@include('emails.partials.order-items', ['order' => $order, 'showThumbnails' => true])
+
 Please keep the payment ready for collection when your order arrives.
 
 Thanks,<br>

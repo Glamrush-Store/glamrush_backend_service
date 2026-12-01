@@ -7,6 +7,8 @@ Your payment for order **{{ $order->order_number }}** has been confirmed. We are
 
 @include('emails.partials.order-summary', ['order' => $order])
 
+@include('emails.partials.order-items', ['order' => $order, 'showThumbnails' => true])
+
 @if ($payment)
 @component('mail::panel')
 **Payment method:** {{ str_replace('_', ' ', ucfirst($payment->provider)) }}
