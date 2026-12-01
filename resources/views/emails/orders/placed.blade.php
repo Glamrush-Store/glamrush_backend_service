@@ -7,7 +7,7 @@ Thanks for shopping with {{ config('app.name') }}. Your order has been created a
 
 @include('emails.partials.order-summary', ['order' => $order])
 
-@include('emails.partials.order-items', ['order' => $order])
+@include('emails.partials.order-items', ['order' => $order, 'showThumbnails' => true])
 
 **Shipping address**
 
